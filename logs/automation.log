@@ -1,0 +1,144 @@
+11:28:45.444 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_AccountRegistrationTest ***
+11:28:45.632 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked Account Link
+11:28:46.262 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked Register Link
+11:28:46.273 [main] INFO  testCases.TC001_AccountRegistrationTest - Inputtin Text Field
+11:28:48.188 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating confirmation message
+11:30:05.347 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_AccountRegistrationTest ***
+11:30:05.541 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked Account Link
+11:30:06.623 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked Register Link
+11:30:06.626 [main] INFO  testCases.TC001_AccountRegistrationTest - Inputtin Text Field
+11:30:08.686 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating confirmation message
+11:33:10.760 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_AccountRegistrationTest ***
+11:33:10.926 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked Account Link
+11:33:11.571 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked Register Link
+11:33:11.574 [main] INFO  testCases.TC001_AccountRegistrationTest - Inputtin Text Field
+11:33:13.305 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating confirmation message
+11:35:38.841 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_AccountRegistrationTest ***
+11:35:39.074 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked Account Link
+11:35:39.832 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked Register Link
+11:35:39.834 [main] INFO  testCases.TC001_AccountRegistrationTest - Inputtin Text Field
+11:35:41.452 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating confirmation message
+11:38:07.241 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_AccountRegistrationTest ***
+11:38:07.414 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked Account Link
+11:38:08.112 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked Register Link
+11:38:08.115 [main] INFO  testCases.TC001_AccountRegistrationTest - Inputtin Text Field
+11:38:09.910 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating confirmation message
+11:39:30.773 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_AccountRegistrationTest ***
+11:39:30.973 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked Account Link
+11:39:31.457 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked Register Link
+11:39:31.460 [main] INFO  testCases.TC001_AccountRegistrationTest - Inputtin Text Field
+11:39:33.072 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating confirmation message
+11:42:34.679 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_AccountRegistrationTest ***
+11:42:34.851 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked Account Link
+11:42:35.352 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked Register Link
+11:42:35.355 [main] INFO  testCases.TC001_AccountRegistrationTest - Inputtin Text Field
+11:42:36.988 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating confirmation message
+11:42:37.051 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Finished TC001_AccountRegistrationTest *** 
+11:43:52.731 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_AccountRegistrationTest ***
+11:43:52.911 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked Account Link
+11:43:53.574 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked Register Link
+11:43:53.576 [main] INFO  testCases.TC001_AccountRegistrationTest - Inputtin Text Field
+11:43:55.164 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating confirmation message
+11:43:55.218 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Finished TC001_AccountRegistrationTest *** 
+12:14:00.395 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_AccountRegistrationTest ***
+12:14:00.573 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked Account Link
+12:14:01.421 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked Register Link
+12:14:01.423 [main] INFO  testCases.TC001_AccountRegistrationTest - Inputtin Text Field
+12:14:03.402 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating confirmation message
+12:14:03.462 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Finished TC001_AccountRegistrationTest *** 
+15:08:46.410 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_AccountRegistrationTest ***
+15:08:46.953 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked Account Link
+15:08:47.747 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked Register Link
+15:08:47.750 [main] INFO  testCases.TC001_AccountRegistrationTest - Inputtin Text Field
+15:08:49.828 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating confirmation message
+15:08:50.027 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Finished TC001_AccountRegistrationTest *** 
+15:59:20.858 [main] INFO  testCases.TC002_LoginTest - ***Started TC002_LoginTest*** 
+16:01:40.055 [main] INFO  testCases.TC002_LoginTest - ***Started TC002_LoginTest*** 
+16:02:41.532 [main] INFO  testCases.TC002_LoginTest - ***Started TC002_LoginTest*** 
+16:06:01.655 [main] INFO  testCases.TC002_LoginTest - ***Started TC002_LoginTest*** 
+16:10:22.853 [main] INFO  testCases.TC002_LoginTest - ***Started TC002_LoginTest*** 
+16:10:26.585 [main] INFO  testCases.TC002_LoginTest - ***Fineshed TC002_LoginTest*** 
+11:18:28.510 [main] INFO  testCases.TC003_LoginTestDDT - ***Starting TC003_LoginTestDDT***
+11:18:41.373 [main] INFO  testCases.TC003_LoginTestDDT - ***Starting TC003_LoginTestDDT***
+11:18:43.331 [main] INFO  testCases.TC003_LoginTestDDT - ***Ends TC003_LoginTestDDT***
+11:18:43.336 [main] INFO  testCases.TC003_LoginTestDDT - ***Starting TC003_LoginTestDDT***
+11:18:45.225 [main] INFO  testCases.TC003_LoginTestDDT - ***Ends TC003_LoginTestDDT***
+11:18:45.231 [main] INFO  testCases.TC003_LoginTestDDT - ***Starting TC003_LoginTestDDT***
+11:18:56.520 [main] INFO  testCases.TC003_LoginTestDDT - ***Ends TC003_LoginTestDDT***
+11:18:56.523 [main] INFO  testCases.TC003_LoginTestDDT - ***Starting TC003_LoginTestDDT***
+11:18:58.108 [main] INFO  testCases.TC003_LoginTestDDT - ***Ends TC003_LoginTestDDT***
+11:18:58.116 [main] INFO  testCases.TC003_LoginTestDDT - ***Starting TC003_LoginTestDDT***
+10:23:25.129 [main] INFO  testCases.TC003_LoginTestDDT - ***Starting TC003_LoginTestDDT***
+10:23:38.885 [main] INFO  testCases.TC003_LoginTestDDT - ***Starting TC003_LoginTestDDT***
+10:23:43.051 [main] INFO  testCases.TC003_LoginTestDDT - ***Ends TC003_LoginTestDDT***
+10:23:43.071 [main] INFO  testCases.TC003_LoginTestDDT - ***Starting TC003_LoginTestDDT***
+10:23:46.331 [main] INFO  testCases.TC003_LoginTestDDT - ***Ends TC003_LoginTestDDT***
+10:23:46.352 [main] INFO  testCases.TC003_LoginTestDDT - ***Starting TC003_LoginTestDDT***
+10:23:58.617 [main] INFO  testCases.TC003_LoginTestDDT - ***Ends TC003_LoginTestDDT***
+10:23:58.630 [main] INFO  testCases.TC003_LoginTestDDT - ***Starting TC003_LoginTestDDT***
+10:24:02.399 [main] INFO  testCases.TC003_LoginTestDDT - ***Ends TC003_LoginTestDDT***
+10:24:02.417 [main] INFO  testCases.TC003_LoginTestDDT - ***Starting TC003_LoginTestDDT***
+10:43:30.722 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_AccountRegistrationTest ***
+10:43:31.184 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked Account Link
+10:43:32.215 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked Register Link
+10:43:32.225 [main] INFO  testCases.TC001_AccountRegistrationTest - Inputtin Text Field
+10:43:35.666 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating confirmation message
+10:43:35.859 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Finished TC001_AccountRegistrationTest *** 
+11:59:33.568 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_AccountRegistrationTest ***
+11:59:34.110 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked Account Link
+11:59:35.245 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked Register Link
+11:59:35.256 [main] INFO  testCases.TC001_AccountRegistrationTest - Inputtin Text Field
+11:59:39.196 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating confirmation message
+11:59:39.378 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Finished TC001_AccountRegistrationTest *** 
+12:02:05.814 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_AccountRegistrationTest ***
+12:02:06.331 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked Account Link
+12:02:08.102 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked Register Link
+12:02:08.109 [main] INFO  testCases.TC001_AccountRegistrationTest - Inputtin Text Field
+12:02:12.344 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating confirmation message
+14:55:06.076 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_AccountRegistrationTest ***
+14:55:06.645 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked Account Link
+14:55:07.397 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked Register Link
+14:55:07.399 [main] INFO  testCases.TC001_AccountRegistrationTest - Inputtin Text Field
+14:55:09.357 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating confirmation message
+15:01:28.947 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_AccountRegistrationTest ***
+15:01:29.123 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked Account Link
+15:01:29.640 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked Register Link
+15:01:29.642 [main] INFO  testCases.TC001_AccountRegistrationTest - Inputtin Text Field
+15:01:31.509 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating confirmation message
+15:01:31.559 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Finished TC001_AccountRegistrationTest *** 
+16:18:41.309 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_AccountRegistrationTest ***
+16:18:41.479 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked Account Link
+16:18:42.094 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked Register Link
+16:18:42.096 [main] INFO  testCases.TC001_AccountRegistrationTest - Inputtin Text Field
+16:18:43.828 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating confirmation message
+16:18:43.884 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Finished TC001_AccountRegistrationTest *** 
+16:19:42.243 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_AccountRegistrationTest ***
+16:19:42.443 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked Account Link
+16:19:42.968 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked Register Link
+16:19:42.971 [main] INFO  testCases.TC001_AccountRegistrationTest - Inputtin Text Field
+16:19:44.683 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating confirmation message
+16:19:44.735 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Finished TC001_AccountRegistrationTest *** 
+16:23:22.055 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_AccountRegistrationTest ***
+16:23:22.228 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked Account Link
+16:23:22.707 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked Register Link
+16:23:22.710 [main] INFO  testCases.TC001_AccountRegistrationTest - Inputtin Text Field
+16:23:24.370 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating confirmation message
+16:23:24.430 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Finished TC001_AccountRegistrationTest *** 
+06:24:08.595 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_AccountRegistrationTest ***
+06:24:09.494 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked Account Link
+06:24:10.180 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked Register Link
+06:24:10.184 [main] INFO  testCases.TC001_AccountRegistrationTest - Inputtin Text Field
+06:24:12.477 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating confirmation message
+06:24:12.603 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Finished TC001_AccountRegistrationTest *** 
+10:42:59.894 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_AccountRegistrationTest ***
+10:43:00.205 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked Account Link
+10:43:00.941 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked Register Link
+10:43:00.960 [main] INFO  testCases.TC001_AccountRegistrationTest - Inputtin Text Field
+10:43:02.887 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating confirmation message
+10:43:02.947 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Finished TC001_AccountRegistrationTest *** 
+10:50:16.503 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_AccountRegistrationTest ***
+10:50:16.717 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked Account Link
+10:50:17.220 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked Register Link
+10:50:17.223 [main] INFO  testCases.TC001_AccountRegistrationTest - Inputtin Text Field
+10:50:18.469 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating confirmation message
+10:50:19.210 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Finished TC001_AccountRegistrationTest *** 
